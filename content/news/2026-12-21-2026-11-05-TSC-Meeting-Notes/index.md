@@ -1,14 +1,14 @@
 ---
 title: 'TSC Meeting Notes of 2026-11-05'
 author: "Marcus Müller"
-date: "2026-11-24"
+date: "2026-12-21"
 categories: ["tsc"]
 aliases: ["/news/2025-11-05 TSC Meeting Notes"]
 ---
 
 ## Preface
 
-GNU Radio is governed by a community-formed Technical Steering Committee (TSC). The protocols of its meetings are public. You find the newest one below.
+GNU Radio is governed by a community-formed Technical Steering Committee (TSC). The protocols of its meetings are public.
 
 ---
 <!--more-->
