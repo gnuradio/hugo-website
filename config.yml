@@ -50,11 +50,11 @@ params:
       enable: false
   # Static replacement for the old home carousel.
   conference:
-    enable: true
-    title: GNU Radio Conference 2026
-    subtitle: September 21 - 24, 2026 - Raleigh, NC
+    enable: false
+    title: GNU Radio Conference 2027
+    subtitle: Month Day from - Day to, 2027
     image: conference_bg_default.jpg
-    link_url: https://events.gnuradio.org/e/grcon26
+    link_url: https://events.gnuradio.org/e/grcon27
     link_text: Conference details
   # Horizontal icon row; entries live in data/features/
   features:
